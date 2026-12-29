@@ -1,13 +1,13 @@
 {
-    "geode": "6.0.0-alpha.2",
+    "geode": "v6.2.0",
     "gd": {
-        "win": "*",
-        "android": "*",
-        "mac": "*",
-        "ios": "*"
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
     },
-    "id": "megalarp.megalarp",
-    "name": "MegaLarp",
+    "id": "superhack.superhack",
+    "name": "SuperHack",
     "version": "v1.0.0",
     "developer": "MegaLarp Team",
     "description": "Open-source cross-platform MegaHack alternative for Geometry Dash (2.207-2.209) with ImGui overlay, keybinds, themes, gameplay/visual/creator/QoL hacks.",
